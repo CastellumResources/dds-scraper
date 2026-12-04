@@ -1,6 +1,70 @@
 [
   {
     "source": "The Onion",
+    "headline": "China Tests New Space Weapon",
+    "excerpt": "According to the Pentagon, China recently tested out a new space weapon in Earth’s orbit, following recent admissions by the U.S. of having deployed its own space-based weapons. What do you think? The post China Tests New Space Weapon appeared first on The Onion .",
+    "link": "https://theonion.com/china-tests-new-space-weapon/",
+    "published_at": "Thu, 03 Dec 2026 21:21:47 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2025/05/Face-Old-Woman.jpg?w=200"
+  },
+  {
+    "source": "The Onion",
+    "headline": "IRS Releases Bigfoot’s Tax Records",
+    "excerpt": "WASHINGTON—In an effort to shed light on the financial activities of one of the most prominent figures in American folklore, the Internal Revenue Service on Thursday released the tax records of Bigfoot. “After many decades of secrecy, the pecuniary affairs of the large humanoid creature known as Bigfoot, or Sasquatch, are finally being made available to […] The post IRS Releases Bigfoot’s Tax Records appeared first on The Onion .",
+    "link": "https://theonion.com/irs-releases-bigfoots-tax-records/",
+    "published_at": "Thu, 03 Dec 2026 20:19:32 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/IRS_Releases_Bigfoots-NIB-PH.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "Warren Buffett Leaves Each Of His Children Healthy, Milk-Producing Goat",
+    "excerpt": "OMAHA, NE—In language emphasizing the bequest would provide everything necessary to financially prosper in life, a reading of the late Warren Buffett’s will revealed Thursday that the longtime CEO of Berkshire Hathaway had left each of his children a healthy, milk-producing goat. “Their names are Dinky, Maisie, and Sunshine, and I am confident that with […] The post Warren Buffett Leaves Each Of His Children Healthy, Milk-Producing Goat appeared first on The Onion .",
+    "link": "https://theonion.com/warren-buffett-leaves-each-of-his-children-healthy-milk-producing-goat/",
+    "published_at": "Thu, 03 Dec 2026 20:17:17 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/Warren_Buffet_Leaves-NIB-PH-G.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "If You All Could Stop Screaming For A Moment, We Have A Fun Little Song Where We Each Introduce Ourselves",
+    "excerpt": "Hello, God’s vast creation! How are we all doing this lovely Judgment Day? Big thanks to all you sinners for putting up with the boiling oceans and the fountainsof blood to be with us here tonight. We’re the Four Horsemen, and boy do we have something unforgettable planned for you! But first, as your hosts […] The post If You All Could Stop Screaming For A Moment, We Have A Fun Little Song Where We Each Introduce Ourselves appeared first on The Onion .",
+    "link": "https://theonion.com/if-you-all-could-stop-screaming-for-a-moment-we-have-a-fun-little-song-where-we-each-introduce-ourselves/",
+    "published_at": "Thu, 03 Dec 2026 16:40:10 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/OE_If_You_Could_All_Stop_Screaming_IHA_GR-R.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "Assembly Not Included",
+    "excerpt": "Materials and land necessary to construct a gorgeous 5-bedroom Victorian, plus one complimentary Allen wrench. Reference #15889 The post Assembly Not Included appeared first on The Onion .",
+    "link": "https://theonion.com/assembly-not-included/",
+    "published_at": "Thu, 03 Dec 2026 16:34:13 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/Assembly_Not_Included_Realestate_SS_PH_R.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "Chinchilla Included",
+    "excerpt": "The previous tenants left their pet chinchilla. Shelters say they don’t take those, and no one has any idea what to do with it. Right now the yard guy is feeding it when he comes to do the hedges. Reference #545433 The post Chinchilla Included appeared first on The Onion .",
+    "link": "https://theonion.com/chinchilla-included/",
+    "published_at": "Thu, 03 Dec 2026 16:32:42 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/Chinchilla_Realestate_SS_PH_R.jg_.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "Don’t Lie, You Don’t Know What “Sq. Ft.” Actually Is",
+    "excerpt": "1,200, 600, 430, or 3,000. Any number this listing has in relation to square footage won’t register with you because you really have no sense of what this measurement means in practice. Reference #46676 The post Don’t Lie, You Don’t Know What “Sq. Ft.” Actually Is appeared first on The Onion .",
+    "link": "https://theonion.com/dont-lie-you-dont-know-what-sq-ft-actually-is/",
+    "published_at": "Thu, 03 Dec 2026 16:31:20 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/Dont_Lie_RealEstate_G_PH_R.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "3-Bed, 2-Bath Craftsman",
+    "excerpt": "We are legally obligated to inform you that this beautifully restored home is located next door to a family whose kid is building a potato cannon. Reference #054543 The post 3-Bed, 2-Bath Craftsman appeared first on The Onion .",
+    "link": "https://theonion.com/3-bed-2-bath-craftsman/",
+    "published_at": "Thu, 03 Dec 2026 16:29:13 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/Craftsman_Realestate_SS_PH_R.jpg"
+  },
+  {
+    "source": "The Onion",
     "headline": "Serious Pool Player Brings Own Table To Dive Bar",
     "excerpt": "The post Serious Pool Player Brings Own Table To Dive Bar appeared first on The Onion .",
     "link": "https://theonion.com/serious-pool-player-brings-own-table-to-dive-bar/",
@@ -14,70 +78,6 @@
     "link": "https://theonion.com/draftkings-launches-new-everyone-who-gambles-gets-rich-ad-campaign/",
     "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
     "image": "https://theonion.com/wp-content/uploads/2026/12/DraftKings_Launches_NIB_G_GR-socials.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "All The Stars We Lost In 2026 At The Hands Of June Squibb",
-    "excerpt": "The post All The Stars We Lost In 2026 At The Hands Of June Squibb appeared first on The Onion .",
-    "link": "https://theonion.com/all-the-stars-we-lost-in-2026-at-the-hands-of-june-squibb/",
-    "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/All_The_Stars-MAG-PH-G.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "What To Know About ‘The Gilded Age’",
-    "excerpt": "HBO has officially renewed The Gilded Age for a fifth season. The Onion shares everything you need to know about the period drama. Q: Who is The Gilded Age for? A: People who’ve got some knitting to catch up on. Q: Is it plot-driven? A: No, this show is driven by the LGBTQ+ community’s insatiable […] The post What To Know About ‘The Gilded Age’ appeared first on The Onion .",
-    "link": "https://theonion.com/what-to-know-about-the-gilded-age/",
-    "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/EXP_The_Golden_Age_MSD_PH.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "Warren Buffett Buried In Humble Roadside Ditch",
-    "excerpt": "The post Warren Buffett Buried In Humble Roadside Ditch appeared first on The Onion .",
-    "link": "https://theonion.com/warren-buffett-buried-in-humble-roadside-ditch/",
-    "published_at": "Wed, 02 Dec 2026 19:10:10 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/Warren_Buffett_Buried-SB-PH-G_socialcrop.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "Lizard Would Give Anything To Have Nipples",
-    "excerpt": "GILA BEND, AZ—Saying he would gladly forfeit every single scale on his body for just a couple of the soft, fleshy nubs, a local lizard told reporters Wednesday that he would give anything to have nipples. “I know I have some interesting and useful features, but when I look at myself, all I really notice is […] The post Lizard Would Give Anything To Have Nipples appeared first on The Onion .",
-    "link": "https://theonion.com/lizard-would-give-anything-to-have-nipples/",
-    "published_at": "Wed, 02 Dec 2026 14:00:00 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/11/Lizard_Would_Give-NIB-PH-R.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "DNC Opens Primary Debates To Anyone With Spot-On Obama Impression",
-    "excerpt": "WASHINGTON—In an effort to ensure all promising candidates have the opportunity to make their case to the American electorate, the Democratic National Committee confirmed Wednesday its 2028 primary debates would be open to anyone with a spot-on Barack Obama impression. “The next presidential election will be one of the most consequential in modern history, which is why […] The post DNC Opens Primary Debates To Anyone With Spot-On Obama Impression appeared first on The Onion .",
-    "link": "https://theonion.com/dnc-opens-primary-debates-to-anyone-with-spot-on-obama-impression/",
-    "published_at": "Wed, 02 Dec 2026 14:00:00 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/11/DNC_Opens_Midterms_NIB_PH-G.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "Security Guard Chasing Streaker Also Nude",
-    "excerpt": "The post Security Guard Chasing Streaker Also Nude appeared first on The Onion .",
-    "link": "https://theonion.com/security-guard-chasing-streaker-also-nude/",
-    "published_at": "Wed, 02 Dec 2026 14:00:00 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/Security_Guard_SB_G_GR-socials.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "Pentagon Strips Black War Heroes Of Names",
-    "excerpt": "WASHINGTON—Saying the honor was intended only for the most deserving of recipients, Pentagon officials announced plans Tuesday to strip Black war heroes of their names. “For too long, the forces of political correctness have resulted in names being awarded to individuals who, quite frankly, lacked the most basic qualifications to receive them,” said Defense Secretary Pete […] The post Pentagon Strips Black War Heroes Of Names appeared first on The Onion .",
-    "link": "https://theonion.com/pentagon-strips-black-war-heroes-of-names/",
-    "published_at": "Wed, 02 Dec 2026 14:00:00 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/Pentagon_Strips_NIB_G_PH-socials.jpg"
-  },
-  {
-    "source": "The Onion",
-    "headline": "Everybody Huang Chung Tonight",
-    "excerpt": "The post Everybody Huang Chung Tonight appeared first on The Onion .",
-    "link": "https://theonion.com/everybody-huang-chung-tonight/",
-    "published_at": "Wed, 02 Dec 2026 14:00:00 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/KellyEverybodyHuangChungTonight-SOCIAL.jpg"
   },
   {
     "source": "The Daily Mash",
