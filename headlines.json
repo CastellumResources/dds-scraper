@@ -1,6 +1,30 @@
 [
   {
     "source": "The Onion",
+    "headline": "Oral-B Introduces New Steel Wool Toothbrush",
+    "excerpt": "CINCINNATI—Claiming the innovative technology would completely obliterate plaque from the face of the earth, Oral-B began began selling a new steel wool electric toothbrush this week. “Regular toothbrushes still leave traces of bacteria, debris, and enamel, but our new breakthrough steel wool bristles scrape and abrade the surface of the tooth with such force that […] The post Oral-B Introduces New Steel Wool Toothbrush appeared first on The Onion .",
+    "link": "https://theonion.com/oral-b-introduces-new-steel-wool-toothbrush/",
+    "published_at": "Mon, 14 Dec 2026 14:00:00 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/12/OralB_Introduces-NIB-IHA-GR.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "Sympathy Card From Coworkers First Man Hearing About Dad’s Death",
+    "excerpt": "FERNLEY, NV—Blinking in disbelief as he scanned the handwritten condolences, local sales manager Louis Steinman told reporters Monday that a sympathy card he received from coworkers was the first he had heard of his dad’s death. “I was confused by the envelope on my desk because my birthday was back in April, but then there’s […] The post Sympathy Card From Coworkers First Man Hearing About Dad’s Death appeared first on The Onion .",
+    "link": "https://theonion.com/sympathy-card-from-coworkers-first-man-hearing-about-dads-death/",
+    "published_at": "Mon, 14 Dec 2026 14:00:00 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2026/10/Sympathy_Card_NIB_IHA-GR.jpg"
+  },
+  {
+    "source": "The Onion",
+    "headline": "Lottery Winner Detained By ICE After Claiming $1 Million Prize",
+    "excerpt": "A Boston resident was arrested by U.S. Customs and Immigration Enforcement less than a week after winning $1 million on a scratch-off lottery ticket. What do you think? The post Lottery Winner Detained By ICE After Claiming $1 Million Prize appeared first on The Onion .",
+    "link": "https://theonion.com/lottery-winner-detained-by-ice-after-claiming-1-million-prize/",
+    "published_at": "Mon, 14 Dec 2026 14:00:00 +0000",
+    "image": "https://theonion.com/wp-content/uploads/2025/05/Face-Young-Woman.jpg?w=200"
+  },
+  {
+    "source": "The Onion",
     "headline": "Packer Reemerges From Lambeau Leap With Skeleton Picked Clean",
     "excerpt": "The post Packer Reemerges From Lambeau Leap With Skeleton Picked Clean appeared first on The Onion .",
     "link": "https://theonion.com/packer-reemerges-from-lambeau-leap-with-skeleton-picked-clean/",
@@ -56,28 +80,44 @@
     "image": "https://theonion.com/wp-content/uploads/2026/12/Statshot-Traveling_Home_IHA_GR.jpg"
   },
   {
-    "source": "The Onion",
-    "headline": "Princess Diana’s ‘Revenge Dress’ Sells For $7.2 Million",
-    "excerpt": "Princess Diana’s iconic “revenge dress,” which she wore after then-Prince Charles admitted to having an affair, sold for almost $7.2 million, becoming the most valuable fashion garment ever sold at auction. What do you think? The post Princess Diana’s ‘Revenge Dress’ Sells For $7.2 Million appeared first on The Onion .",
-    "link": "https://theonion.com/princess-dianas-revenge-dress-sells-for-7-2-million/",
-    "published_at": "Thu, 10 Dec 2026 22:44:22 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2025/05/Face-Black.jpg?w=200"
+    "source": "The Daily Mash",
+    "headline": "Pint on sofa at 7pm: A work from home employee’s Christmas party schedule",
+    "excerpt": "SWANKY office workers aren’t the only people being treated to a work Christmas party. Here’s how lazy WFH slackers will celebrate the festive season.",
+    "link": "https://www.thedailymash.co.uk/news/work/pint-on-sofa-at-7pm-a-work-from-home-employees-christmas-party-schedule-20261214271768",
+    "published_at": "Mon, 14 Dec 2026 13:00:04 +0000",
+    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261214123237/wfh-wine-667x375-1.jpg"
   },
   {
-    "source": "The Onion",
-    "headline": "Artist Profile: Lana Del Rey",
-    "excerpt": "After an extended delay, Lana Del Rey has announced that two new albums are coming soon. Here is everything you need to know about the singer-songwriter before the release of Stove and its untitled companion album: Birth Name: Betty America Genre: God no, not country, not her too Fan Base Name: Cognitive behavioral therapy patients […] The post Artist Profile: Lana Del Rey appeared first on The Onion .",
-    "link": "https://theonion.com/artist-profile-lana-del-rey/",
-    "published_at": "Thu, 10 Dec 2026 20:29:17 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/Lana_Del_EXP_G_PH.jpg"
+    "source": "The Daily Mash",
+    "headline": "Lee Majors: how to explain him to young people",
+    "excerpt": "YET another formerly famous person has died, and this one’s the hardest to explain yet. Here’s how to break the loss of Lee Majors to the young.",
+    "link": "https://www.thedailymash.co.uk/news/celebrity/lee-majors-how-to-explain-him-to-young-people-20261214271762",
+    "published_at": "Mon, 14 Dec 2026 12:00:10 +0000",
+    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261214115030/lee-majors-667x375-1.jpg"
   },
   {
-    "source": "The Onion",
-    "headline": "What Are We Discussing In Therapy?",
-    "excerpt": "The post What Are We Discussing In Therapy? appeared first on The Onion .",
-    "link": "https://theonion.com/what-are-we-discussing-in-therapy/",
-    "published_at": "Thu, 10 Dec 2026 16:37:15 +0000",
-    "image": "https://theonion.com/wp-content/uploads/2026/12/STATSHOT_What_Are_We_Discussing_IHA_GR.jpg"
+    "source": "The Daily Mash",
+    "headline": "Manchester United: oh, could it be? Six reasons they might really, finally, be going down",
+    "excerpt": "FOOTBALL fans have hardly dared dream of this moment and still struggle to believe it. But these six reasons could mean Manchester United are relegated at long last.",
+    "link": "https://www.thedailymash.co.uk/sport/manchester-united-oh-could-it-be-six-reasons-they-might-really-finally-be-going-down-20261214271757",
+    "published_at": "Mon, 14 Dec 2026 11:00:28 +0000",
+    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261214105820/united-down-667x375-1.jpg"
+  },
+  {
+    "source": "The Daily Mash",
+    "headline": "Newly-divorced man delighted by how low dating standards have become",
+    "excerpt": "THE bar for being considered a catch is lower than it has ever been, according to a man back on the dating market for the first time in 20 years.",
+    "link": "https://www.thedailymash.co.uk/news/relationships/newly-divorced-man-delighted-by-how-low-dating-standards-have-become-20261214271751",
+    "published_at": "Mon, 14 Dec 2026 10:00:05 +0000",
+    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261214095230/divorced-man-667x375-1.jpg"
+  },
+  {
+    "source": "The Daily Mash",
+    "headline": "Life expectancy shorter in the North because they’re not bloody time wasters",
+    "excerpt": "LIFE expectancy in the North of England is lower than in the South because Northerners refuse to fanny about clinging to life like softies, it has emerged.",
+    "link": "https://www.thedailymash.co.uk/news/health/life-expectancy-shorter-in-the-north-because-theyre-not-bloody-time-wasters-20261214271746",
+    "published_at": "Mon, 14 Dec 2026 09:00:14 +0000",
+    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261214085402/northern-man-667x375-1-1.jpg"
   },
   {
     "source": "The Daily Mash",
@@ -97,6 +137,14 @@
   },
   {
     "source": "The Daily Mash",
+    "headline": "My return to power begins with winning Eurovision, says Netanyahu",
+    "excerpt": "",
+    "link": "https://www.thedailymash.co.uk/news/international/my-return-to-power-begins-with-winning-eurovision-says-netanyahu-20261211271742",
+    "published_at": "Fri, 11 Dec 2026 17:00:38 +0000",
+    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261211164631/netanyahu-667x375-2.jpg"
+  },
+  {
+    "source": "The Daily Mash",
     "headline": "Government considers linking cost of licence fee to how Tory you are",
     "excerpt": "THE government is to charge higher licence fees to right-wing households while good liberal ones get it for free, it has emerged.",
     "link": "https://www.thedailymash.co.uk/politics/government-considers-linking-cost-of-licence-fee-to-how-tory-you-are-20261211271718",
@@ -110,53 +158,5 @@
     "link": "https://www.thedailymash.co.uk/news/celebrity/pretending-to-be-boris-johnson-five-fun-uses-for-the-leaked-passports-20261211271709",
     "published_at": "Fri, 11 Dec 2026 11:26:19 +0000",
     "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261211105907/boris-johnson-SMALL.jpeg"
-  },
-  {
-    "source": "The Daily Mash",
-    "headline": "How to mourn Eamonn Holmes and Don McLean simultaneously and equally",
-    "excerpt": "YESTERDAY, the world lost two giants in their respective fields: Eamonn Holmes and Don McLean. Here’s how to mourn both concurrently to get it over with quicker.",
-    "link": "https://www.thedailymash.co.uk/news/celebrity/how-to-mourn-eamonn-holmes-and-don-mclean-simultaneously-and-equally-20261211271707",
-    "published_at": "Fri, 11 Dec 2026 10:33:31 +0000",
-    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261211103005/eamonn-holmes-SMALL.jpeg"
-  },
-  {
-    "source": "The Daily Mash",
-    "headline": "Six issues with this whole ‘Britain will soon be at war with Russia’ thing",
-    "excerpt": "BRITAIN’S media and generals seem convinced we’re going to war with Russia, but it feels like we’re getting ahead of ourselves. Here are some reservations you’ve got.",
-    "link": "https://www.thedailymash.co.uk/news/war/six-issues-with-this-whole-britain-will-soon-be-at-war-with-russia-thing-20261211271685",
-    "published_at": "Fri, 11 Dec 2026 09:00:12 +0000",
-    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261210214333/ukraine-machine-gun-SMALL222.jpeg"
-  },
-  {
-    "source": "The Daily Mash",
-    "headline": "Ex-Apprentice contestant involved in bullshit",
-    "excerpt": "",
-    "link": "https://www.thedailymash.co.uk/news/business/ex-apprentice-contestant-involved-in-bullshit-20261210271681",
-    "published_at": "Thu, 10 Dec 2026 17:00:05 +0000",
-    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261210163638/Jessica-667x375-1.jpg"
-  },
-  {
-    "source": "The Daily Mash",
-    "headline": "Being a morning person, and other things people are wrongly proud of",
-    "excerpt": "PEOPLE seem to think that being up and about before everyone else makes them a modern-day Gandhi. Here is more stuff they mistake for being a good person.",
-    "link": "https://www.thedailymash.co.uk/news/lifestyle/being-a-morning-person-and-other-things-people-are-wrongly-proud-of-20261210271647",
-    "published_at": "Thu, 10 Dec 2026 12:00:42 +0000",
-    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261210113427/morning-person-SMALL.jpeg"
-  },
-  {
-    "source": "The Daily Mash",
-    "headline": "Six Zendaya looks that, if we’re honest, are f**king dreadful",
-    "excerpt": "ZENDAYA is a beautiful woman who turns up at movie premieres in clothing purposely designed to make her look a clown. These are six of the worst:",
-    "link": "https://www.thedailymash.co.uk/news/celebrity/six-zendaya-looks-that-if-were-honest-are-fking-dreadful-20261210271652",
-    "published_at": "Thu, 10 Dec 2026 11:00:14 +0000",
-    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261210103953/dune-zendaya-SMALL333.jpeg"
-  },
-  {
-    "source": "The Daily Mash",
-    "headline": "Six minor details to focus on when bored shitless by a nativity play",
-    "excerpt": "STUCK watching a bunch of primary school kids trying to remember their lines? Keep yourself slightly entertained by focusing on these details of the production.",
-    "link": "https://www.thedailymash.co.uk/news/arts-entertainment/six-minor-details-to-focus-on-when-bored-shitless-by-a-nativity-play-20261210271632",
-    "published_at": "Thu, 10 Dec 2026 10:01:07 +0000",
-    "image": "https://cdn.thedailymash.co.uk/wp-content/uploads/20261209200356/children-nativity-SMALL.jpeg"
   }
 ]
